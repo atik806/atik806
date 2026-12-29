@@ -11,6 +11,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=atik806&color=bb9af7&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/atik806?style=for-the-badge&color=7dcfff&labelColor=1a1b2e)
 ![Status](https://img.shields.io/badge/STATUS-Building_something-7c3aed?style=for-the-badge&labelColor=1a1b2e)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-atik--shahriar.vercel.app-7dcfff?style=for-the-badge&labelColor=1a1b2e)](https://atik-shahriar.vercel.app)
 
 </div>
 
